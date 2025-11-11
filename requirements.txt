@@ -1,0 +1,27 @@
+# Student Access Control System - Python Dependencies
+
+# Core Computer Vision
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+
+# QR Code Detection
+pyzbar==0.1.9
+
+# Face Detection
+mediapipe==0.10.8
+
+# TensorFlow Lite for Face Recognition
+tflite-runtime==2.14.0
+# Note: If tflite-runtime installation fails, use full TensorFlow:
+# tensorflow==2.14.0
+
+# Numerical Operations
+numpy==1.24.3
+
+# GPIO Control (Raspberry Pi 5 compatible)
+gpiozero==2.0.1
+lgpio==0.2.2.0
+
+# Database (SQLite is built-in to Python, no additional package needed)
+
+# Logging and Utilities (built-in to Python)

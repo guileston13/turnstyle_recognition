@@ -1,0 +1,91 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# OneDrive temporary files
+~$*
+
+# Logs and databases
+logs/
+*.log
+data/*.db
+data/*.sqlite
+
+# Model files (large binaries)
+models/*.tflite
+models/*.pb
+models/*.onnx
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Coverage and test outputs
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Compiled protobufs, generated files
+*.pyc
+
+# Personal files
+*.pem
+*.key
+
+# Windows shortcuts
+*.lnk
+
+# Ignore build artifacts
+*.egg
+*.egg-info
+
+# Local configuration
+local_settings.py
+
+# Ignore database backups
+data/backups/
+
+# Ignore temporary files from editors
+*~
+*.swp
+
+# End of .gitignore
